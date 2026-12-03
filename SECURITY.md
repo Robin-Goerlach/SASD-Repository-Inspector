@@ -1,0 +1,9 @@
+# Security and safe use
+
+Use only bounded, trusted local repositories and trusted Git installation/configuration. Git may honor repository configuration, filters, attributes and object storage; this tool is not a sandbox and does not promise safe inspection of hostile repositories. No privileged execution or live/production tests. Never bypass safe.directory or ownership checks.
+
+Invoke Git without a shell, with absolute validated working tree paths and explicit arguments. Remove inherited Git overrides that redirect repository/index/object paths or inject config (prefer stripping all GIT_* variables then setting required controlled values). Disable optional locks, fsmonitor, untracked cache and interactive prompting; disable lazy fetch using a supported control or reject partial/promisor repositories before status if the baseline Git lacks a reliable control. Do not use network-capable commands; disable Git transport protocols in child environment. Use a finite per-command timeout (proposed 15 seconds), catch errors, and do not execute arbitrary hooks or helpers intentionally. Assess configuration/filter risks before claiming read-only or offline behavior; trusted configuration is a precondition. Do not add a blanket safe.directory exception.
+
+Do not collect remote URLs, file contents or credentials in reports; escape control characters and avoid raw Git stderr by default. Local paths and branch names themselves may be sensitive: reports remain local unless separately authorized. No writes in scanned trees by design, no fetch, checkout, clean, reset, index update, or release operation. Synthetic fixture verification includes before/after checks for unintended changes. Concurrent hostile mutations and resource exhaustion on huge trees are out of scope; report errors rather than concealing them.
+
+Report suspected issues privately to the repository owner; do not disclose secrets in public issues.
