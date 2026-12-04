@@ -2,7 +2,7 @@
 
 Centralized status overview, analysis, and quality control of local Git repositories.
 
-[Deutsch](README.de.md) | [Development contract](DEVELOPMENT-CONTRACT.md) | [Roadmap](ROADMAP.md)
+[Deutsch](README.de.md) | [Development contract](DEVELOPMENT-CONTRACT.md) | [Assignment 1](ASSIGNMENT-01.md) | [Roadmap](ROADMAP.md)
 
 **Status:** documentation baseline; implementation pending. Version 0.1.0 is a target, not a released executable.
 

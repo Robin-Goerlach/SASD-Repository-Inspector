@@ -21,4 +21,6 @@ Proposed complete adoption of [CORE](https://github.com/Robin-Goerlach/SASD-Rapi
 
 R1 is suitable because the tool is reusable and bounded, has no persistent database or third-party Python packages, and can be verified against isolated Git fixtures. Failure could mislead a developer, so unknown/incomplete results must be explicit. Git is a justified external dependency for repository semantics. No untrusted repositories, elevated privileges or public operational deployment; reassess scope, risk and profile for these or materially greater maintenance commitments. R0 is less suitable for this reusable tested tool; R2 is deferred by the candidate.
 
+Review: 2026-12-04; scope retained, Git semantics and completion clarified in linked documents. See [Assignment 1](ASSIGNMENT-01.md). Preparation is not implementation authority.
+
 Approval reference: **pending**. Record explicit approval and material changes here or link the approving record. Apply Scope Guard and Requirement Brake to both features and process. Required failures or missing checks block DONE.

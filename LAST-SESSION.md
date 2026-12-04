@@ -1,7 +1,7 @@
-# Handoff — 2026-12-03
+# Handoff — 2026-12-04
 
-Scope: prepare project documentation for owner review, not implement. Existing MIT license preserved. Proposed CLI, risk boundary, acceptance tests and roadmap recorded.
+Documentation review completed; [Assignment 1](ASSIGNMENT-01.md) prepared for owner activation. No implementation authorized by this file. Existing license and history preserved. Proposed R1 scope unchanged; clarified branch ambiguity, missing upstream, shallow history, bare repositories and partial clone safeguards.
 
-Next assignment (requires owner authorization): inspect starting revision and worktree; record contract approval; read pinned CORE/R1; implement only v0.1.0; execute synthetic automated checks; review diff and record actual evidence; stop at boundary. No push/release/installation or live scan implied.
+Exploratory synthetic Git probes in Debian 13 / Git 2.47.3 / Python 3.13.5 confirmed that a missing upstream may omit branch.ab and that a real branch named (detached) is ambiguous in porcelain headers. These are preparation observations, not v0.1.0 tests or Debian 12 qualification.
 
-Current verification: no executable or test suite. No implementation readiness claim.
+Next: owner activates the assignment explicitly; Codex records adoption and verifies the intended environment, implements, tests, reviews and stops at the agreed boundary. No push, tag, installation, release or live scan.
